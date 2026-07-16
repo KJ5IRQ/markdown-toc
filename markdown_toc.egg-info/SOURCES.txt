@@ -1,0 +1,9 @@
+README.md
+markdown_toc.py
+pyproject.toml
+markdown_toc.egg-info/PKG-INFO
+markdown_toc.egg-info/SOURCES.txt
+markdown_toc.egg-info/dependency_links.txt
+markdown_toc.egg-info/entry_points.txt
+markdown_toc.egg-info/top_level.txt
+tests/test_markdown_toc.py
