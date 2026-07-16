@@ -1,2 +1,0 @@
-[console_scripts]
-markdown-toc = markdown_toc:main
