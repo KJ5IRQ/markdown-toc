@@ -4,6 +4,10 @@ build-backend="setuptools.build_meta"
 [project]
 name="markdown-toc"
 version="0.1.0"
+description="Extract Markdown headings, anchors, and detect duplicate anchors"
+requires-python=">=3.11"
+license={text="MIT"}
+readme="README.md"
 [project.scripts]
 markdown-toc="markdown_toc:main"
 [tool.setuptools]
